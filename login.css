@@ -32,7 +32,7 @@ input {
   border: 1px solid #dbe4f1;
   background: #f6f9fd;
   border-radius: 10px;
-  cursor: not-allowed;
+  cursor:auto;
   opacity: 1;
 }
 input::placeholder { color: #657791; }
