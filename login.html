@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
+  <title>邮箱登录 · 安全演练</title>
+  <link rel="icon" href="shield.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main>
+    <div class="panel">
+      <svg class="mail" aria-hidden="true" viewBox="0 0 64 64">
+        <rect x="2" y="2" width="60" height="60" rx="17" fill="currentColor" stroke="none"/>
+        <rect x="13" y="19" width="38" height="27" rx="4" fill="white" stroke="none"/>
+        <path d="m14 23 16 12q2 1.5 4 0l16-12" stroke-width="3"/>
+      </svg>
+      <h1>邮箱登录</h1>
+      <div class="field">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 8 6q1 1 2 0l8-6"/></svg>
+        <input disabled readonly type="email" autocomplete="off" aria-label="邮箱地址" placeholder="邮箱地址">
+      </div>
+      <div class="field">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></svg>
+        <input disabled readonly type="password" autocomplete="off" aria-label="密码" placeholder="密码">
+      </div>
+      <a class="btn primary" href="index.html#mail-drill">登录</a>
+      <div class="links">
+        <a href="index.html#mail-drill">忘记密码</a>
+        <a href="index.html#mail-drill">立即注册</a>
+      </div>
+      <a class="help" href="index.html#mail-drill">登录时遇到问题？<span>获取帮助</span></a>
+    </div>
+    <p class="note"><img src="shield.svg" width="18" height="20" alt="">安全演练 · 输入框已禁用，无需填写个人信息</p>
+  </main>
+</body>
+</html>

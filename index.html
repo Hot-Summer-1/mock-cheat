@@ -7,7 +7,8 @@
   <title>警惕钓鱼邮件 · 邮件安全指南</title>
   <link rel="icon" href="shield.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <script src="quiz.js" defer></script>
+  <script src="quiz.js?v=2" defer></script>
+  <script src="drill.js" defer></script>
 </head>
 <body id="top">
   <a href="#main" class="skip">跳到正文</a>
@@ -147,7 +148,15 @@
     </div>
   </footer>
 
-  <dialog aria-labelledby="quiz-heading">
+  <dialog id="drill" aria-labelledby="drill-heading" aria-describedby="drill-message">
+    <img src="phishing.svg" width="210" height="165" alt="">
+    <h2 id="drill-heading">很遗憾，你中招了！</h2>
+    <p id="drill-message">刚才的邮箱登录页是一次钓鱼演练。两个输入框都已禁用，页面没有收集你的邮箱或密码。</p>
+    <p>在钓鱼网站上，连“忘记密码”和“获取帮助”也可能是陷阱。登录前，先核对地址栏里的域名，或从自己的书签打开官网。</p>
+    <form method="dialog"><button class="btn primary">我知道了</button></form>
+  </dialog>
+
+  <dialog id="quiz" aria-labelledby="quiz-heading">
     <div class="quiz-bar">
       <h2 id="quiz-heading">安全自测</h2>
       <button id="close" aria-label="关闭自测"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>

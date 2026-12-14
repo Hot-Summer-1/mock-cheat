@@ -19,7 +19,7 @@ const questions = [
   }
 ];
 
-const quiz = document.querySelector('dialog');
+const quiz = document.querySelector('#quiz');
 const start = document.querySelector('#start');
 const progress = document.querySelector('#progress');
 const question = document.querySelector('#question');

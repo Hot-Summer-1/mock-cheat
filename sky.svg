@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <g id="plane">
+      <path d="M0 36 136 0 72 100 49 60 26 80 29 51Z" fill="#fff"/>
+      <path d="M29 51 136 0 41 57 26 80Z" fill="#abccff"/>
+      <path d="M41 57 136 0 72 100Z" fill="#74aaff"/>
+      <path d="M26 80 41 57 51 70Z" fill="#4388ef"/>
+    </g>
+    <path id="star" d="M0-12Q1-1 11 0Q1 1 0 12Q-1 1-11 0Q-1-1 0-12Z" fill="#92bfff"/>
+  </defs>
+  <path d="M-50 658Q195 430 735 669T1520 423V900H-50Z" fill="white" opacity=".33"/>
+  <path d="M-50 663Q217 852 712 631T1500 610V900H-50Z" fill="white" opacity=".35"/>
+  <g stroke="#9ac2f9" stroke-linecap="round" stroke-width="3" stroke-dasharray="6 12">
+    <path d="M-10 461c251 65 324-93 222-109-97-16-38 183 100-40"/>
+    <path d="M1040 523c80 155 249 140 218 71s-152 93 206 135"/>
+  </g>
+  <use href="#plane" transform="translate(245 238) rotate(-15)"/>
+  <use href="#plane" transform="translate(1091 471) scale(-.72 .72) rotate(-9)" opacity=".8"/>
+  <use href="#star" x="167" y="236"/><use href="#star" x="1173" y="344"/>
+  <use href="#star" x="344" y="553"/><use href="#star" x="1314" y="474"/>
+  <g fill="#b2d5ff">
+    <circle cx="390" cy="317" r="6"/><circle cx="1090" cy="251" r="8"/>
+    <circle cx="1143" cy="486" r="4"/><circle cx="287" cy="620" r="5"/>
+  </g>
+</svg>
