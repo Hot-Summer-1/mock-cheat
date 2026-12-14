@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="从发件地址、催促话术、链接和附件识别钓鱼邮件，了解如何核实、举报，以及误点后的补救措施。">
+  <title>警惕钓鱼邮件 · 邮件安全指南</title>
+  <link rel="icon" href="shield.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="quiz.js" defer></script>
+</head>
+<body id="top">
+  <a href="#main" class="skip">跳到正文</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="checklist" viewBox="0 0 24 24">
+      <rect x="8" y="2" width="8" height="5" rx="2"/><path d="M8 4H6q-2 0-2 2v14q0 2 2 2h12q2 0 2-2V6q0-2-2-2h-2M8 14l3 3 5-6"/>
+    </symbol>
+    <symbol id="life" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="m5 5 4 4m6 6 4 4M5 19l4-4m6-6 4-4"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="shield.svg" width="36" height="40" alt="">邮件安全指南</a>
+      <nav aria-label="页面导航">
+        <a href="#identify">识别钓鱼邮件</a>
+        <a href="#prevent">防范措施</a>
+        <a href="#respond">应急处理</a>
+      </nav>
+      <button id="start" class="btn" hidden><svg aria-hidden="true"><use href="#checklist"/></svg>安全自测</button>
+    </div>
+  </header>
+  <main id="main">
+    <div class="hero">
+      <div class="wrap intro">
+        <div class="copy">
+          <div class="label">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10v4q0 2 2 2h5l10 4V4L10 8H5q-2 0-2 2Zm7-2v8m-5 0 2 5h4l-2-5m13-6v4"/></svg>
+            网络安全提醒
+          </div>
+          <h1>警惕<span>钓鱼邮件<svg aria-hidden="true" viewBox="0 0 240 18" preserveAspectRatio="none"><path d="M2 14Q106-7 236 10Q247 13 231 14Q118 5 5 18Q-3 18 2 14Z"/></svg></span></h1>
+          <p>钓鱼邮件常冒充你信任的人或机构，诱导你点击链接、打开附件或泄露个人信息。点击之前，先停下来核实。</p>
+          <div class="actions">
+            <a class="btn primary" href="#identify">学习识别方法<svg aria-hidden="true" class="down"><use href="#arrow"/></svg></a>
+            <a class="btn secondary" href="#respond"><svg aria-hidden="true"><use href="#life"/></svg>误点了怎么办</a>
+          </div>
+        </div>
+        <div class="hero-art"><img src="phishing.svg" alt="" width="560" height="440"></div>
+      </div>
+    </div>
+
+    <section id="identify" class="wrap section">
+      <h2>如何识别钓鱼邮件？</h2>
+      <p class="lead">收到邮件时，留意这四个常见的危险信号</p>
+      <div class="grid">
+        <article>
+          <div class="icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32">
+              <circle cx="14" cy="10" r="6" fill="currentColor" fill-opacity=".15"/>
+              <path d="M3 27v-2q0-6 11-6 2 0 4 .4"/><circle cx="23" cy="22" r="5" fill="white"/><path d="m27 26 3 3"/>
+            </svg>
+          </div>
+          <h3>发件地址异常</h3>
+          <p>显示名称可以伪造。展开完整地址，留意 @ 后域名里的拼写错误、相似字符或陌生后缀。</p>
+        </article>
+        <article>
+          <div class="icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32">
+              <circle cx="16" cy="17" r="11" fill="currentColor" fill-opacity=".1"/>
+              <path d="M16 10v7l4 3M3 8l5-5m16 0 5 5M9 26l-2 3m16-3 2 3"/>
+            </svg>
+          </div>
+          <h3>刻意制造紧迫感</h3>
+          <p>对方可能用停用账号、取消资格等理由催你限时操作。催得越急，越要先核实。</p>
+        </article>
+        <article>
+          <div class="icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32">
+              <path d="m13 11 5-5a6 6 0 0 1 8.5 8.5l-5 5M19 21l-5 5a6 6 0 0 1-8.5-8.5l5-5m1.5 7 8-8"/>
+            </svg>
+          </div>
+          <h3>链接指向可疑网站</h3>
+          <p>按钮、图片和二维码都可能隐藏真实网址。电脑上可将鼠标悬停在链接上，核对目标域名，切勿只看页面外观。</p>
+        </article>
+        <article>
+          <div class="icon">
+            <svg aria-hidden="true" viewBox="0 0 32 32">
+              <path d="M15 29H8a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h10l7 7v5M17 3v8h8M10 16h6m-6 5h3"/>
+              <path d="M22 18q1-2 2 0l6 10q.5 1-1 1H17q-1.5 0-1-1Z" fill="currentColor" stroke-width="1.5"/>
+              <path d="M23 21v2.5m0 2.7v.1" stroke="white" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <h3>附件来历不明</h3>
+          <p>别随意打开意料之外的压缩包、程序或文档。尤其要警惕要求关闭安全防护或启用宏的提示。</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="tint">
+      <section id="prevent" class="wrap section">
+        <h2>收到可疑邮件，怎么做？</h2>
+        <ol class="steps">
+          <li>
+            <h3>先暂停操作</h3>
+            <p>不要点击链接、扫描二维码或回复邮件。不要提供密码、验证码和支付信息，也不要批准陌生的登录请求。</p>
+          </li>
+          <li>
+            <h3>换个渠道核实</h3>
+            <p>从常用书签或官方应用进入服务，查看是否有相应通知。也可以拨打已知的官方电话，避开邮件提供的联系方式。</p>
+          </li>
+          <li>
+            <h3>举报可疑邮件</h3>
+            <p>使用邮箱里的“举报钓鱼邮件”功能。涉及工作账号时，通过内部渠道联系安全团队，避免把可疑链接转发给其他人。</p>
+          </li>
+        </ol>
+      </section>
+    </div>
+
+    <section id="respond" class="wrap section">
+      <h2>已经误点了怎么办？</h2>
+      <p class="lead">根据你刚才的操作，查看对应的处理步骤</p>
+      <div class="cases">
+        <details open>
+          <summary>只点开了链接或扫了码，还没输入信息</summary>
+          <p>关闭页面，不要同意授权、安装软件或继续操作。检查下载记录，别打开意外下载的文件。若怀疑有恶意下载，请更新安全软件并进行全盘扫描，然后举报原邮件。</p>
+        </details>
+        <details>
+          <summary>输入了密码、验证码，或批准了陌生登录</summary>
+          <p>立即在可信设备上通过官网或官方应用更改密码，退出其他设备，并开启多因素认证。其他使用相同密码的账号也要分别更换密码。检查找回账号的联系方式和邮箱转发规则，移除陌生设置。若已无法登录，尽快联系官方客服找回账号。</p>
+        </details>
+        <details>
+          <summary>打开了可疑附件或运行了程序</summary>
+          <p>停止操作。若运行了可疑程序、启用了宏或发现设备异常，先断开网络，用另一台设备联系技术支持。工作设备请按单位安全流程处理。个人设备应使用最新的安全软件全面查杀，确认安全前不要在该设备上登录重要账号。</p>
+        </details>
+        <details>
+          <summary>泄露了银行卡信息或已经转账</summary>
+          <p>立即通过银行或支付机构的官方渠道联系客服，说明情况并申请止付或冻结。保留原邮件、交易记录和相关截图，尽快向当地警方报案。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bar">
+      <span><img alt="" src="shield.svg" width="24" height="27">邮件安全指南</span>
+      <a href="#top">返回顶部<svg aria-hidden="true" class="up"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog aria-labelledby="quiz-heading">
+    <div class="quiz-bar">
+      <h2 id="quiz-heading">安全自测</h2>
+      <button id="close" aria-label="关闭自测"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div id="progress"></div>
+    <h3 id="question" tabindex="-1"></h3>
+    <div id="answers"></div>
+    <p role="status" id="feedback"></p>
+    <button id="next" class="btn primary" hidden></button>
+  </dialog>
+</body>
+</html>
